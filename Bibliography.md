@@ -20,11 +20,11 @@ _We present a highly accurate single-image super-resolution (SR) method. Our met
 ***
 # (2018) Image Super-Resolution Using Very Deep Residual Channel Attention Networks
 
-**Title :** Image Super-Resolution Using Very Deep Residual Channel Attention Networks
-**Authors :** Yulun Zhang, Kunpeng Li, Kai Li, Lichen Wang, Bineng Zhong, and Yun Fu
+**Title :** Image Super-Resolution Using Very Deep Residual Channel Attention Networks  
+**Authors :** Yulun Zhang, Kunpeng Li, Kai Li, Lichen Wang, Bineng Zhong, and Yun Fu  
 **Year :** 2018  
 **Organization :** Northeastern University, USA  
-**Link :** [https://arxiv.org/pdf/1807.02758.pdf](https://arxiv.org/pdf/1807.02758.pdf)
+**Link :** [https://arxiv.org/pdf/1807.02758.pdf](https://arxiv.org/pdf/1807.02758.pdf)  
 
 **Abstract**
 
