@@ -4,6 +4,7 @@
 
 **Title :** Accurate Image Super-Resolution Using Very Deep Convolutional Networks  
 **Authors :** Jiwon Kim, Jung Kwon Lee and Kyoung Mu Lee  
+**Year :** 2016  
 **Organization :** Seoul National University, South-Korea  
 **Link :** [https://cv.snu.ac.kr/research/VDSR/VDSR_CVPR2016.pdf](https://cv.snu.ac.kr/research/VDSR/VDSR_CVPR2016.pdf)
 
