@@ -39,14 +39,10 @@ _Convolutional neural network (CNN) depth is of crucial importance for image sup
 
 ***
 # (2021) Image Super-Resolution via Iterative Refinement
-
 **Title :** Image Super-Resolution via Iterative Refinement
-**Authors :** Chitwan Saharia, Jonathan Ho, William Chan, Tim Salimans, David J. Fleet, Mohammad Norouzi 
-
+**Authors :** Chitwan Saharia, Jonathan Ho, William Chan, Tim Salimans, David J. Fleet, Mohammad Norouzi
 **Year :** 2021
-
-**Organization :** Google Research, Brain Team 
-
+**Organization :** Google Research, Brain Team
 **Link :** [https://arxiv.org/pdf/2104.07636](https://arxiv.org/pdf/2104.07636.pdf)
 
 **Abstract**
