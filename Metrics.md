@@ -36,3 +36,17 @@ Visual information fidelity (VIF) is a full reference image quality assessment i
 **Score :** 
 
 The Fréchet inception distance (FID) is a metric used to assess the quality of images created by a generative model, like a generative adversarial network (GAN). Unlike the earlier inception score (IS), which evaluates only the distribution of generated images, the FID compares the distribution of generated images with the distribution of real images that were used to train the generator. Rather than directly comparing images pixel by pixel (for example, as done by the L2 norm), the FID compares the mean and standard deviation of one of the deeper layers in a convolutional neural network named Inception v3. These layers are closer to output nodes that correspond to real-world objects such as a specific breed of dog or an airplane, and further from the shallow layers near the input image. As a result, they tend to mimic human perception of similarity in images
+
+## Python Package to use metrics 
+
+https://pypi.org/project/image-similarity-measures/
+
+The package contains the eight following evaluation metrics to access the similarity between two images :
+- Root mean square error (RMSE)
+- Peak signal-to-noise ratio (PSNR)
+- Structural Similarity Index (SSIM)
+- Feature-based similarity index (FSIM)
+- Information theoretic-based Statistic Similarity Measure (ISSM)
+- Signal to reconstruction error ratio (SRE)
+- Spectral angle mapper (SAM)
+- Universal image quality index (UIQ)
