@@ -56,3 +56,5 @@ _We present SR3, an approach to image Super-Resolution via Repeated Refinement. 
 **Github :** [https://github.com/Janspiry/Image-Super-Resolution-via-Iterative-Refinement](https://github.com/Janspiry/Image-Super-Resolution-via-Iterative-Refinement)
 
 **Github.io :** [https://iterative-refinement.github.io](https://iterative-refinement.github.io)
+
+[https://github.com/xinntao/Real-ESRGAN/blob/master/Training.md](https://github.com/xinntao/Real-ESRGAN/blob/master/Training.md)
